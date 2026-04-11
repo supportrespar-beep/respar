@@ -10,11 +10,11 @@ import { motion } from 'framer-motion'
 
 export function HeroSection() {
   return (
-    <section id="hero" className="relative min-h-[70vh] flex items-center pt-32 pb-32 overflow-hidden">
+    <section id="hero" className="relative min-h-[60vh] flex items-center pt-32 pb-16 lg:pt-40 lg:pb-24 overflow-hidden">
       {/* Dynamic Background Elements */}
       <div className="absolute inset-0 bg-grid-pattern opacity-[0.03] -z-10" />
-      <div className="absolute top-[-10%] right-[-5%] w-[500px] h-[500px] bg-primary/10 rounded-full blur-[120px] -z-10 animate-pulse" />
-      <div className="absolute bottom-[-10%] left-[-5%] w-[400px] h-[400px] bg-secondary/10 rounded-full blur-[100px] -z-10" />
+      <div className="absolute top-[-10%] right-[-5%] w-[400px] h-[400px] bg-primary/10 rounded-full blur-[100px] -z-10 animate-pulse" />
+      <div className="absolute bottom-[-10%] left-[-5%] w-[300px] h-[300px] bg-secondary/10 rounded-full blur-[80px] -z-10" />
       
       <Container>
         <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -32,13 +32,13 @@ export function HeroSection() {
               </span>
             </div>
 
-            <h1 className="text-3xl md:text-5xl lg:text-7xl font-extrabold text-slate-900 mb-6 leading-[1.1] tracking-tight max-w-2xl">
+            <h1 className="text-xl md:text-2xl lg:text-4xl font-extrabold text-slate-900 mb-3 leading-tight tracking-tight max-w-xl">
               Empowering scholars,{' '}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-amber-500 pb-1">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-amber-500">
                 expert consultancy
               </span>
               {' '}and academic institutions{' '}
-              <span className="text-blue-600 italic font-black whitespace-nowrap block sm:inline-block drop-shadow-sm">Research Partner</span>
+              <span className="text-blue-600 italic font-black whitespace-nowrap drop-shadow-sm">Research Partner</span>
             </h1>
 
             <p className="text-lg md:text-xl text-slate-600 mb-10 max-w-xl leading-relaxed">
