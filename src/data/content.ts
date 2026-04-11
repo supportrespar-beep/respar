@@ -20,12 +20,12 @@ export const metadata = {
 export const statisticsData = [
   {
     number: "127+",
-    label: "Happy Customer",
+    label: "Happy Customers",
     description: "Researchers who have successfully reached their goals"
   },
   {
     number: "72+",
-    label: "Project Completed",
+    label: "Projects Completed",
     description: "Successful academic projects delivered with excellence"
   },
   {
@@ -35,7 +35,7 @@ export const statisticsData = [
   },
   {
     number: "64+",
-    label: "Experience Advisers",
+    label: "Experienced Advisers",
     description: "Expert PhD-qualified advisors at your service"
   },
   {
@@ -199,7 +199,7 @@ export const footerContent = {
     title: "COMPANY",
     links: [
       { name: "About Us", href: "/about" },
-      { name: "Service", href: "/services" },
+      { name: "Services", href: "/services" },
       { name: "Contact Us", href: "/contact" }
     ]
   },
@@ -207,7 +207,7 @@ export const footerContent = {
     title: "SUPPORT",
     links: [
       { name: "Privacy Policy", href: "/privacy" },
-      { name: "Term & Conditions", href: "/terms" },
+      { name: "Terms & Conditions", href: "/terms" },
       { name: "Refund & Delivery Policy", href: "/refund" },
       { name: "Contact Us", href: "/contact" }
     ]
