@@ -19,10 +19,10 @@ export function TestimonialsSection() {
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="inline-flex items-center space-x-2 bg-orange-50 px-4 py-2 rounded-full mb-6"
+            className="inline-flex items-center space-x-2 bg-amber-50 px-4 py-2 rounded-full mb-6"
           >
-            <Star className="w-4 h-4 text-orange-500 fill-orange-500" />
-            <span className="text-xs font-black text-orange-500 uppercase tracking-widest leading-none">Success Stories</span>
+            <Star className="w-4 h-4 text-amber-500 fill-amber-500" />
+            <span className="text-xs font-black text-amber-500 uppercase tracking-widest leading-none">Success Stories</span>
           </motion.div>
           
           <motion.h2 
@@ -59,7 +59,7 @@ export function TestimonialsSection() {
               
               <div className="flex space-x-1 mb-4">
                 {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-3 h-3 text-orange-500 fill-orange-500" />
+                  <Star key={i} className="w-3 h-3 text-amber-500 fill-amber-500" />
                 ))}
               </div>
 

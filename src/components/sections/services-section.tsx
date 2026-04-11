@@ -27,7 +27,7 @@ export function ServicesSection() {
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="text-orange-500 font-bold tracking-widest uppercase text-sm mb-4"
+              className="text-amber-500 font-bold tracking-widest uppercase text-sm mb-4"
             >
               Expert Guidance
             </motion.div>
@@ -79,7 +79,7 @@ export function ServicesSection() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 mb-8">
                   {service.features.map((feature, i) => (
                     <div key={i} className="flex items-center text-sm font-bold text-slate-500 group-hover:text-slate-700 transition-colors">
-                      <div className="w-2 h-2 bg-orange-500 rounded-full mr-3 shrink-0" />
+                      <div className="w-2 h-2 bg-amber-500 rounded-full mr-3 shrink-0" />
                       {feature}
                     </div>
                   ))}

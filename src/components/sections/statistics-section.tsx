@@ -38,7 +38,7 @@ export function StatisticsSection() {
                 <div className="text-4xl lg:text-5xl font-black text-slate-900 mb-4 tracking-tighter tabular-nums">
                   {stat.number}
                 </div>
-                <div className="text-xs lg:text-sm font-bold text-slate-500 uppercase tracking-widest px-2 group-hover:text-orange-500 transition-colors duration-500">
+                <div className="text-xs lg:text-sm font-bold text-slate-500 uppercase tracking-widest px-2 group-hover:text-amber-500 transition-colors duration-500">
                   {stat.label}
                 </div>
               </motion.div>

@@ -32,16 +32,16 @@ export function HeroSection() {
               </span>
             </div>
 
-            <h1 className="text-2xl md:text-3xl lg:text-4xl font-extrabold text-slate-900 mb-6 leading-tight tracking-tight max-w-2xl">
+            <h1 className="text-3xl md:text-5xl lg:text-7xl font-extrabold text-slate-900 mb-6 leading-[1.1] tracking-tight max-w-2xl">
               Empowering scholars,{' '}
-              <span className="text-transparent bg-clip-text bg-linear-to-r from-blue-600 to-orange-500 pb-1">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-amber-500 pb-1">
                 expert consultancy
               </span>
               {' '}and academic institutions{' '}
-              <span className="text-blue-600 italic font-black whitespace-nowrap">Research Partner</span>
+              <span className="text-blue-600 italic font-black whitespace-nowrap block sm:inline-block drop-shadow-sm">Research Partner</span>
             </h1>
 
-            <p className="text-xl text-slate-600 mb-10 max-w-xl leading-relaxed">
+            <p className="text-lg md:text-xl text-slate-600 mb-10 max-w-xl leading-relaxed">
               {heroContent.subtitle}
             </p>
 
@@ -56,7 +56,7 @@ export function HeroSection() {
               <Button 
                 size="lg" 
                 variant="outline" 
-                className="w-full sm:w-auto border-2 border-orange-500 text-orange-600 hover:bg-orange-50 px-10 py-7 text-lg rounded-2xl transition-all hover:-translate-y-1"
+                className="w-full sm:w-auto border-2 border-amber-500 text-amber-600 hover:bg-amber-50 px-10 py-7 text-lg rounded-2xl transition-all hover:-translate-y-1"
               >
                 {heroContent.ctaButtons[1].text}
               </Button>
@@ -97,7 +97,7 @@ export function HeroSection() {
                 {/* Floating badge */}
                 <div className="absolute top-6 right-6 bg-white/90 backdrop-blur-sm p-4 rounded-3xl shadow-xl border border-white">
                   <div className="flex items-center space-x-3">
-                    <div className="px-3 py-2 bg-orange-500 rounded-xl flex items-center justify-center text-white font-black text-xs shadow-lg shadow-orange-500/20">
+                    <div className="px-3 py-2 bg-amber-500 rounded-xl flex items-center justify-center text-white font-black text-xs shadow-lg shadow-amber-500/20">
                       100%
                     </div>
                     <div className="text-[11px] font-bold text-slate-800 uppercase tracking-tight">

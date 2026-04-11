@@ -27,7 +27,7 @@ export function ExpertiseGrid() {
               transition={{ duration: 0.6 }}
             >
               <h2 className="text-2xl md:text-3xl font-black text-slate-900 mb-6 tracking-tight">
-                Our Specialized <span className="text-blue-600">Expertise</span>
+                Our Specialized <span className="text-amber-600">Expertise</span>
               </h2>
               <p className="text-lg text-slate-600 leading-relaxed mb-8">
                 Our multidisciplinary team comprises experienced researchers, writers, editors, and publication consultants ensuring your research stands out with precision and integrity.
@@ -43,7 +43,7 @@ export function ExpertiseGrid() {
                     transition={{ delay: index * 0.05 }}
                     className="flex items-start gap-3 p-4 rounded-xl bg-slate-50 border border-slate-100 hover:border-blue-200 transition-colors group"
                   >
-                    <CheckCircle2 className="w-6 h-6 text-blue-600 shrink-0 mt-0.5 group-hover:scale-110 transition-transform" />
+                    <CheckCircle2 className="w-6 h-6 text-amber-600 shrink-0 mt-0.5 group-hover:scale-110 transition-transform" />
                     <span className="font-bold text-slate-800 tracking-tight">{item}</span>
                   </motion.div>
                 ))}
@@ -52,11 +52,11 @@ export function ExpertiseGrid() {
           </div>
 
           <div className="w-full lg:w-1/2 self-stretch min-h-[320px] relative bg-slate-900 overflow-hidden rounded-[2rem] flex flex-col items-center justify-center p-8 text-center text-white">
-            <div className="absolute inset-0 bg-linear-to-br from-blue-900/40 to-slate-900/90 z-10" />
+            <div className="absolute inset-0 bg-linear-to-br from-amber-900/40 to-slate-900/90 z-10" />
             <div className="relative z-20 space-y-3 py-6">
-              <div className="text-blue-400 font-black text-5xl md:text-7xl tracking-tight">100%</div>
+              <div className="text-amber-400 font-black text-5xl md:text-7xl tracking-tight">100%</div>
               <p className="text-lg font-bold max-w-xs mx-auto">Plagiarism-free and AI-authentic content guaranteed.</p>
-              <div className="w-24 h-1 bg-blue-600 mx-auto rounded-full" />
+              <div className="w-24 h-1 bg-amber-600 mx-auto rounded-full" />
             </div>
             
             {/* Animated particles background */}

@@ -27,7 +27,7 @@ export function Footer() {
 
           {/* Company Links */}
           <div>
-            <h3 className="text-xl font-bold mb-8 tracking-tight border-l-4 border-orange-500 pl-4">
+            <h3 className="text-xl font-bold mb-8 tracking-tight border-l-4 border-amber-500 pl-4">
               {footerContent.company.title}
             </h3>
             <ul className="space-y-4">
@@ -46,7 +46,7 @@ export function Footer() {
 
           {/* Support Links */}
           <div>
-            <h3 className="text-xl font-bold mb-8 tracking-tight border-l-4 border-orange-500 pl-4">
+            <h3 className="text-xl font-bold mb-8 tracking-tight border-l-4 border-amber-500 pl-4">
               {footerContent.support.title}
             </h3>
             <ul className="space-y-4">
@@ -65,18 +65,18 @@ export function Footer() {
 
           {/* Contact Details */}
           <div>
-            <h3 className="text-xl font-bold mb-8 tracking-tight border-l-4 border-orange-500 pl-4">
+            <h3 className="text-xl font-bold mb-8 tracking-tight border-l-4 border-amber-500 pl-4">
               GET IN TOUCH
             </h3>
             <ul className="space-y-6 text-sm">
               <li className="flex items-start space-x-3">
-                <MapPin className="w-5 h-5 text-orange-500 shrink-0" />
+                <MapPin className="w-5 h-5 text-amber-500 shrink-0" />
                 <span className="text-blue-100/80 leading-relaxed">
                   {footerContent.contact.address}
                 </span>
               </li>
               <li className="flex items-center space-x-3">
-                <Mail className="w-5 h-5 text-orange-500 shrink-0" />
+                <Mail className="w-5 h-5 text-amber-500 shrink-0" />
                 <a href={`mailto:${footerContent.contact.email}`} className="text-blue-100/80 hover:text-white transition-colors">
                   {footerContent.contact.email}
                 </a>

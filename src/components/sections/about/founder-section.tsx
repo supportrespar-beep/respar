@@ -23,18 +23,18 @@ export function FounderSection() {
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
-            className="w-full lg:w-2/5 relative flex-shrink-0"
+            className="w-full lg:w-2/5 relative flex-shrink-0 mt-6 lg:mt-0"
           >
             {/* Glowing ring behind photo */}
             <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-blue-400/20 to-amber-400/20 blur-xl scale-105" />
 
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-square max-w-sm mx-auto">
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-square max-w-[280px] md:max-w-sm mx-auto">
               <Image
                 src="/images/founder.png"
                 alt="Vevek S. — Founder & Co-Director"
                 fill
                 className="object-cover object-top"
-                sizes="(max-width: 768px) 100vw, 40vw"
+                sizes="(max-width: 768px) 280px, 400px"
                 priority
               />
               {/* Subtle gradient overlay at bottom */}
@@ -47,7 +47,7 @@ export function FounderSection() {
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ delay: 0.5, duration: 0.4 }}
               viewport={{ once: true }}
-              className="absolute -bottom-4 -right-4 bg-white rounded-2xl shadow-xl px-4 py-3 flex items-center gap-2 border border-blue-100 max-w-[200px]"
+              className="absolute -bottom-4 right-0 lg:-right-4 bg-white rounded-2xl shadow-xl px-4 py-3 flex items-center gap-2 border border-blue-100 max-w-[180px] lg:max-w-[200px]"
             >
               <Award className="w-5 h-5 text-amber-500 flex-shrink-0" />
               <span className="text-xs font-bold text-slate-700 leading-tight">M.Phil Gold Medalist</span>

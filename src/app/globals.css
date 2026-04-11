@@ -12,7 +12,7 @@
   --primary: 221 100% 50%;
   --primary-foreground: 210 40% 98%;
   
-  --secondary: 35 100% 50%;
+  --secondary: 45 100% 50%;
   --secondary-foreground: 210 40% 98%;
 
   --muted: 210 40% 96.1%;
@@ -28,7 +28,7 @@
 
   /* Custom HSL for gradients */
   --rp-blue: 221 100% 50%;
-  --rp-orange: 35 100% 50%;
+  --rp-orange: 45 100% 50%;
 }
 
 .dark {
@@ -40,7 +40,7 @@
   --popover-foreground: 210 40% 98%;
   --primary: 217.2 91.2% 59.8%;
   --primary-foreground: 222.2 84% 4.9%;
-  --secondary: 35 100% 50%;
+  --secondary: 45 100% 50%;
   --secondary-foreground: 210 40% 98%;
   --muted: 217.2 32.6% 17.5%;
   --muted-foreground: 215 20.2% 65.1%;

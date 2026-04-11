@@ -18,7 +18,7 @@ const steps = [
     title: 'Research & Analysis',
     description: 'In-depth literature review and data analysis using advanced tools and methodologies.',
     icon: <BrainCircuit className="w-8 h-8" />,
-    color: 'bg-orange-500'
+    color: 'bg-amber-500'
   },
   {
     phase: 'Phase 03',
@@ -32,7 +32,7 @@ const steps = [
     title: 'Completion & Success',
     description: 'Final submission support and ensuring successful publication or thesis defense.',
     icon: <CheckCircle2 className="w-8 h-8" />,
-    color: 'bg-orange-500'
+    color: 'bg-amber-500'
   }
 ]
 
