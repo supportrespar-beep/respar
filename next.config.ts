@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Triggering fresh production deployment to fix 404
   images: {
     remotePatterns: [
       {
