@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button'
 import { Container } from '@/components/common/container'
 import { ArrowRight, Sparkles } from 'lucide-react'
 import Image from 'next/image'
+import Link from 'next/link'
 import { heroContent } from '@/data/content'
 import { motion } from 'framer-motion'
 
@@ -34,7 +35,7 @@ export function HeroSection() {
 
             <h1 className="text-xl md:text-2xl lg:text-4xl font-extrabold text-slate-900 mb-3 leading-tight tracking-tight max-w-xl">
               Empowering scholars,{' '}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-amber-500">
+              <span className="text-transparent bg-clip-text bg-linear-to-r from-blue-600 to-amber-500">
                 expert consultancy
               </span>
               {' '}and academic institutions{' '}
@@ -47,18 +48,24 @@ export function HeroSection() {
 
             <div className="flex flex-col sm:flex-row items-center gap-5">
               <Button 
+                asChild
                 size="lg" 
                 className="w-full sm:w-auto bg-blue-600 border-none text-white hover:bg-blue-700 px-10 py-7 text-lg rounded-2xl shadow-2xl shadow-blue-600/20 group transform transition-all hover:-translate-y-1"
               >
-                {heroContent.ctaButtons[0].text}
-                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                <Link href={heroContent.ctaButtons[0].href}>
+                  {heroContent.ctaButtons[0].text}
+                  <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                </Link>
               </Button>
               <Button 
+                asChild
                 size="lg" 
                 variant="outline" 
                 className="w-full sm:w-auto border-2 border-amber-500 text-amber-600 hover:bg-amber-50 px-10 py-7 text-lg rounded-2xl transition-all hover:-translate-y-1"
               >
-                {heroContent.ctaButtons[1].text}
+                <Link href={heroContent.ctaButtons[1].href}>
+                  {heroContent.ctaButtons[1].text}
+                </Link>
               </Button>
             </div>
 

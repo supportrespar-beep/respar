@@ -49,11 +49,11 @@ export function Header() {
 
           {/* CTA & Mobile Toggle */}
           <div className="flex items-center space-x-4">
-            <Link href="/contact">
-              <Button className="hidden md:flex bg-blue-600 hover:bg-blue-700 text-white shadow-lg hover:shadow-blue-600/20 transition-all hover:-translate-y-0.5 rounded-full px-6 border-none">
+            <Button asChild className="hidden md:flex bg-blue-600 hover:bg-blue-700 text-white shadow-lg hover:shadow-blue-600/20 transition-all hover:-translate-y-0.5 rounded-full px-6 border-none">
+              <Link href="/contact">
                 Get Consultation
-              </Button>
-            </Link>
+              </Link>
+            </Button>
             
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
@@ -87,11 +87,11 @@ export function Header() {
                 </Link>
               ))}
               <div className="pt-4">
-                <Link href="/contact" onClick={() => setIsMenuOpen(false)}>
-                  <Button className="w-full bg-blue-600 hover:bg-blue-700 text-white py-6 text-lg rounded-xl shadow-xl shadow-blue-600/20 border-none">
-                    Get Consultation
+                  <Button asChild className="w-full bg-blue-600 hover:bg-blue-700 text-white py-6 text-lg rounded-xl shadow-xl shadow-blue-600/20 border-none">
+                    <Link href="/contact" onClick={() => setIsMenuOpen(false)}>
+                      Get Consultation
+                    </Link>
                   </Button>
-                </Link>
               </div>
             </Container>
           </motion.div>

@@ -67,8 +67,8 @@ export function TestimonialsSection() {
                 &ldquo;{testimonial.content}&rdquo;
               </blockquote>
 
-              <div className="flex items-center pt-6 border-t border-slate-50">
-                <div className="w-12 h-12 rounded-xl overflow-hidden bg-blue-50 mr-3 shadow-inner relative shrink-0">
+              <div className="flex items-start pt-6 border-t border-slate-100">
+                <div className="w-12 h-12 rounded-xl overflow-hidden bg-blue-50 mr-4 shadow-inner relative shrink-0 mt-0.5">
                   {testimonial.avatar ? (
                     <Image 
                       src={testimonial.avatar} 
@@ -83,12 +83,15 @@ export function TestimonialsSection() {
                     </div>
                   )}
                 </div>
-                <div className="min-w-0">
-                  <div className="font-black text-slate-900 text-base leading-tight truncate">
-                    {testimonial.name}
+                <div className="min-w-0 flex-1">
+                  <div className="font-black text-slate-900 text-sm leading-snug">
+                    {testimonial.name} <span className="text-slate-500 font-semibold">— {testimonial.role}</span>
                   </div>
-                  <div className="text-[10px] font-bold text-blue-600 uppercase tracking-tight mt-1 truncate">
-                    {testimonial.role}
+                  <div className="text-[11px] text-slate-600 mt-1.5 leading-snug">
+                    <span className="font-bold text-slate-800">Service Used:</span> {testimonial.service}
+                  </div>
+                  <div className="text-[11px] font-medium text-slate-400 mt-0.5">
+                    Customer
                   </div>
                 </div>
               </div>

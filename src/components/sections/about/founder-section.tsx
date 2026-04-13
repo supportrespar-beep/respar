@@ -9,10 +9,10 @@ import { Quote, Award } from 'lucide-react'
 
 export function FounderSection() {
   return (
-    <section className="py-10 bg-gradient-to-br from-slate-50 via-blue-50/30 to-white overflow-hidden relative">
+    <section className="py-10 bg-linear-to-br from-slate-50 via-blue-50/30 to-white overflow-hidden relative">
       {/* Subtle background decoration */}
-      <div className="absolute top-0 right-0 w-80 h-80 bg-blue-100/30 rounded-full blur-3xl -z-0 translate-x-1/2 -translate-y-1/2" />
-      <div className="absolute bottom-0 left-0 w-48 h-48 bg-amber-100/40 rounded-full blur-3xl -z-0 -translate-x-1/3 translate-y-1/3" />
+      <div className="absolute top-0 right-0 w-80 h-80 bg-blue-100/30 rounded-full blur-3xl z-0 translate-x-1/2 -translate-y-1/2" />
+      <div className="absolute bottom-0 left-0 w-48 h-48 bg-amber-100/40 rounded-full blur-3xl z-0 -translate-x-1/3 translate-y-1/3" />
 
       <Container className="relative z-10">
         <div className="flex flex-col lg:flex-row items-center gap-10">
@@ -23,10 +23,10 @@ export function FounderSection() {
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
-            className="w-full lg:w-2/5 relative flex-shrink-0 mt-4 lg:mt-0"
+            className="w-full lg:w-2/5 relative shrink-0 mt-4 lg:mt-0"
           >
             {/* Glowing ring behind photo */}
-            <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-blue-400/20 to-amber-400/20 blur-xl scale-105" />
+            <div className="absolute inset-0 rounded-3xl bg-linear-to-br from-blue-400/20 to-amber-400/20 blur-xl scale-105" />
 
             <div className="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white aspect-square max-w-[260px] md:max-w-sm mx-auto">
               <Image
@@ -38,7 +38,7 @@ export function FounderSection() {
                 priority
               />
               {/* Subtle gradient overlay at bottom */}
-              <div className="absolute bottom-0 inset-x-0 h-20 bg-gradient-to-t from-slate-900/30 to-transparent" />
+              <div className="absolute bottom-0 inset-x-0 h-20 bg-linear-to-t from-slate-900/30 to-transparent" />
             </div>
 
             {/* Credential badge */}
@@ -49,7 +49,7 @@ export function FounderSection() {
               viewport={{ once: true }}
               className="absolute -bottom-3 right-0 lg:-right-3 bg-white rounded-2xl shadow-lg px-3 py-2 flex items-center gap-2 border border-blue-100 max-w-[170px] lg:max-w-[190px]"
             >
-              <Award className="w-4 h-4 text-amber-500 flex-shrink-0" />
+              <Award className="w-4 h-4 text-amber-500 shrink-0" />
               <span className="text-[10px] font-bold text-slate-700 leading-tight">M.Phil Gold Medalist</span>
             </motion.div>
           </motion.div>

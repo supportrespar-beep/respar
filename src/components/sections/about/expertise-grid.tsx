@@ -51,7 +51,7 @@ export function ExpertiseGrid() {
             </motion.div>
           </div>
 
-          <div className="w-full lg:w-1/2 self-stretch min-h-[320px] relative bg-slate-900 overflow-hidden rounded-[2rem] flex flex-col items-center justify-center p-8 text-center text-white">
+          <div className="w-full lg:w-1/2 self-stretch min-h-[320px] relative bg-slate-900 overflow-hidden rounded-4xl flex flex-col items-center justify-center p-8 text-center text-white">
             <div className="absolute inset-0 bg-linear-to-br from-amber-900/40 to-slate-900/90 z-10" />
             <div className="relative z-20 space-y-3 py-6">
               <div className="text-amber-400 font-black text-5xl md:text-7xl tracking-tight">100%</div>

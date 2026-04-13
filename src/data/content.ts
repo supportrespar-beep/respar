@@ -125,7 +125,7 @@ export const testimonialsData = [
     service: "Journal Publication Support",
     content: "The Research Partner helped me publish my paper in a Scopus-indexed journal within three months. The team's communication and precision were outstanding. They made the process stress-free and academically sound.",
     rating: 5,
-    avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150"
+    avatar: "/images/testimonials/dr-nithya-v2.png"
   },
   {
     name: "Dr. Arjun M.",
@@ -133,7 +133,7 @@ export const testimonialsData = [
     service: "Complete Thesis Writing",
     content: "From topic selection to final submission, Research Partner guided me through every phase of my thesis. Their support with literature review and data interpretation was invaluable.",
     rating: 5,
-    avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=150"
+    avatar: "/images/testimonials/dr-arjun-v2.png"
   },
   {
     name: "Ms. Kavitha S.",
@@ -141,7 +141,7 @@ export const testimonialsData = [
     service: "Paraphrasing & Plagiarism Report",
     content: "The paraphrasing and plagiarism correction services helped me improve my research paper quality tremendously. Their plagiarism report gave me confidence before submission.",
     rating: 5,
-    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=150"
+    avatar: "/images/testimonials/ms-kavitha-v2.png"
   },
   {
     name: "Dr. Rahul Verma",
@@ -149,7 +149,7 @@ export const testimonialsData = [
     service: "Thesis Chapter Assistance",
     content: "What stands out about Research Partner is their commitment to originality. Every document I received was plagiarism-free and formatted perfectly for submission.",
     rating: 5,
-    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=150"
+    avatar: "/images/testimonials/dr-rahul-v2.png"
   }
 ]
 
