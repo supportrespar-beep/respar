@@ -8,9 +8,11 @@ import { ResearchLogo } from './research-logo'
 import { Container } from '@/components/common/container'
 import { navigationItems } from '@/data/content'
 import Link from 'next/link'
+import { usePathname } from 'next/navigation'
 import { motion, AnimatePresence } from 'framer-motion'
 
 export function Header() {
+  const pathname = usePathname()
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [isScrolled, setIsScrolled] = useState(false)
 
@@ -40,7 +42,12 @@ export function Header() {
               <Link
                 key={item.name}
                 href={item.href}
-                className="px-4 py-2 text-sm font-medium text-slate-700 hover:text-blue-600 transition-colors rounded-full hover:bg-blue-50"
+                className={cn(
+                  "px-4 py-2 text-sm font-medium transition-colors rounded-full",
+                  pathname === item.href
+                    ? "text-blue-600 bg-blue-50"
+                    : "text-slate-700 hover:text-blue-600 hover:bg-blue-50"
+                )}
               >
                 {item.name}
               </Link>
@@ -80,7 +87,12 @@ export function Header() {
                 <Link
                   key={item.name}
                   href={item.href}
-                  className="block text-2xl font-semibold text-slate-800 hover:text-blue-600 transition-colors"
+                  className={cn(
+                    "block text-2xl font-semibold transition-colors",
+                    pathname === item.href
+                      ? "text-blue-600"
+                      : "text-slate-800 hover:text-blue-600"
+                  )}
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {item.name}

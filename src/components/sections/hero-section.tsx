@@ -11,7 +11,7 @@ import { motion } from 'framer-motion'
 
 export function HeroSection() {
   return (
-    <section id="hero" className="relative min-h-[60vh] flex items-center pt-32 pb-16 lg:pt-40 lg:pb-24 overflow-hidden">
+    <section id="hero" className="relative min-h-[60vh] flex items-center pt-36 pb-16 lg:pt-48 lg:pb-24 overflow-hidden">
       {/* Dynamic Background Elements */}
       <div className="absolute inset-0 bg-grid-pattern opacity-[0.03] -z-10" />
       <div className="absolute top-[-10%] right-[-5%] w-[400px] h-[400px] bg-primary/10 rounded-full blur-[100px] -z-10 animate-pulse" />
@@ -91,18 +91,18 @@ export function HeroSection() {
             transition={{ duration: 1, ease: "easeOut", delay: 0.2 }}
             className="relative"
           >
-            <div className="relative rounded-[2.5rem] overflow-hidden border-8 border-white shadow-[0_50px_100px_-20px_rgba(0,0,0,0.15)] bg-white group hover:scale-[1.02] transition-transform duration-700">
+            <div className="relative rounded-[2.5rem] overflow-hidden border-8 border-white shadow-[0_50px_100px_-20px_rgba(0,0,0,0.15)] bg-white group hover:scale-[1.02] transition-transform duration-700 max-w-[360px] sm:max-w-[450px] aspect-square mx-auto lg:ml-auto">
                <Image
-                 src="/assets/hero-advisor.png"
+                 src="/assets/hero-advisor-new.png"
                  alt="Research Partner Advisor"
                  width={1000}
                  height={1000}
-                 className="w-full h-full object-cover"
+                 className="w-full h-full object-cover object-top"
                  priority
                />
                
                 {/* Floating badge */}
-                <div className="absolute top-6 right-6 bg-white/90 backdrop-blur-sm p-4 rounded-3xl shadow-xl border border-white">
+                <div className="absolute bottom-6 right-6 bg-white/90 backdrop-blur-sm p-4 rounded-3xl shadow-xl border border-white">
                   <div className="flex items-center space-x-3">
                     <div className="px-3 py-2 bg-amber-500 rounded-xl flex items-center justify-center text-white font-black text-xs shadow-lg shadow-amber-500/20">
                       100%

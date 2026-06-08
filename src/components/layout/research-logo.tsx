@@ -11,9 +11,9 @@ import Image from 'next/image'
 
 export function ResearchLogo({ className, size = 'md' }: ResearchLogoProps) {
   const imageSizes = {
-    sm: { w: 140, h: 56 },
-    md: { w: 180, h: 72 },
-    lg: { w: 240, h: 96 }
+    sm: { w: 180, h: 72 },
+    md: { w: 220, h: 88 },
+    lg: { w: 300, h: 120 }
   }
 
   return (

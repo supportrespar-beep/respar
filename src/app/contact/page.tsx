@@ -28,9 +28,9 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="font-bold text-slate-900">Email Us</p>
-                      <a href="mailto:researchpartner27@gmail.com" className="text-slate-600 hover:text-blue-600 transition-colors">researchpartner27@gmail.com</a>
+                      <a href="mailto:sony.032r@gmail.com" className="text-slate-600 hover:text-blue-600 transition-colors">sony.032r@gmail.com</a>
                       <br />
-                      <a href="mailto:vevekpdy@gmail.com" className="text-slate-600 hover:text-blue-600 transition-colors">vevekpdy@gmail.com</a>
+                      <a href="mailto:kavisony0802@gmail.com" className="text-slate-600 hover:text-blue-600 transition-colors">kavisony0802@gmail.com</a>
                     </div>
                   </div>
                   
@@ -40,7 +40,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="font-bold text-slate-900">Call / WhatsApp</p>
-                      <a href="tel:+918825807575" className="text-slate-600 hover:text-blue-600 transition-colors">+91 88258 07575</a>
+                      <a href="tel:+919952345934" className="text-slate-600 hover:text-blue-600 transition-colors">+91 99523 45934</a>
                       <p className="text-xs text-slate-400 mt-1">(Available Mon–Sat, 9:00 AM – 7:00 PM IST)</p>
                     </div>
                   </div>
@@ -51,7 +51,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="font-bold text-slate-900">Office Location</p>
-                      <p className="text-slate-600">Puducherry, India</p>
+                      <p className="text-slate-600">Karaikudi, Tamil Nadu, India</p>
                     </div>
                   </div>
                 </div>
