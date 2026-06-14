@@ -208,13 +208,12 @@ export const footerContent = {
     links: [
       { name: "Privacy Policy", href: "/privacy" },
       { name: "Terms & Conditions", href: "/terms" },
-      { name: "Refund & Delivery Policy", href: "/refund" },
-      { name: "Contact Us", href: "/contact" }
+      { name: "Refund & Delivery Policy", href: "/refund" }
     ]
   },
   contact: {
-    email: "contact@respar.in",
-    address: "Respar.in Research Partner",
+    email: "support.respar@gmail.com",
+    address: "Karaikudi, Tamil Nadu, India",
     description: "The Research Partner empowers scholars with expert, ethical research support from concept to publication, ensuring excellence and global recognition."
   }
 }

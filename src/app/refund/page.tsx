@@ -257,33 +257,23 @@ export default function RefundPolicyPage() {
                 </div>
 
                 <div className="space-y-4 shrink-0 mt-4 md:mt-0">
-                  <a href="mailto:sony.032r@gmail.com" className="flex items-center p-3 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors group w-full sm:w-auto sm:pr-6">
+                  <a href="mailto:support.respar@gmail.com" className="flex items-center p-3 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors group w-full sm:w-auto sm:pr-6">
                     <div className="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center mr-4 shrink-0 text-slate-400 group-hover:text-amber-400 transition-colors">
                       <Mail className="w-4 h-4" />
                     </div>
                     <div className="space-y-0.5">
-                      <p className="text-[10px] text-slate-400 font-medium uppercase tracking-wider">Email Primary</p>
-                      <p className="text-sm font-bold">sony.032r@gmail.com</p>
-                    </div>
-                  </a>
-
-                  <a href="mailto:kavisony0802@gmail.com" className="flex items-center p-3 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors group w-full sm:w-auto sm:pr-6">
-                    <div className="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center mr-4 shrink-0 text-slate-400 group-hover:text-amber-400 transition-colors">
-                      <Mail className="w-4 h-4" />
-                    </div>
-                    <div className="space-y-0.5">
-                      <p className="text-[10px] text-slate-400 font-medium uppercase tracking-wider">Email Secondary</p>
-                      <p className="text-sm font-bold">kavisony0802@gmail.com</p>
+                      <p className="text-[10px] text-slate-400 font-medium uppercase tracking-wider">Email Support</p>
+                      <p className="text-sm font-bold">support.respar@gmail.com</p>
                     </div>
                   </a>
                   
-                  <a href="tel:+919952345934" className="flex items-center p-3 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors group w-full sm:w-auto sm:pr-6">
+                  <a href="tel:+917358345934" className="flex items-center p-3 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors group w-full sm:w-auto sm:pr-6">
                     <div className="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center mr-4 shrink-0 text-slate-400 group-hover:text-amber-400 transition-colors">
                       <Phone className="w-4 h-4" />
                     </div>
                     <div className="space-y-0.5">
                       <p className="text-[10px] text-slate-400 font-medium uppercase tracking-wider">Direct Hotline</p>
-                      <p className="text-sm font-bold">+91 99523 45934</p>
+                      <p className="text-sm font-bold">+91 73583 45934</p>
                     </div>
                   </a>
                 </div>
