@@ -58,6 +58,18 @@ export default function ContactPage() {
                   </div>
 
                   <div className="flex items-start gap-4">
+                    <div className="w-12 h-12 rounded-2xl bg-red-50 text-red-600 flex items-center justify-center shrink-0">
+                      <svg viewBox="0 0 24 24" fill="currentColor" className="w-6 h-6">
+                        <path d="M21.582 6.186a2.616 2.616 0 0 0-1.846-1.846C18.106 4 12 4 12 4s-6.106 0-7.736.34a2.616 2.616 0 0 0-1.846 1.846C2 7.816 2 12 2 12s0 4.184.34 5.814a2.616 2.616 0 0 0 1.846 1.846C5.894 20 12 20 12 20s6.106 0 7.736-.34a2.616 2.616 0 0 0 1.846-1.846C22 16.184 22 12 22 12s0-4.184-.418-5.814zM9.912 15.115V8.885L15.347 12l-5.435 3.115z" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p className="font-bold text-slate-900">YouTube</p>
+                      <a href="https://www.youtube.com/@researchpartner771" target="_blank" rel="noopener noreferrer" className="text-slate-600 hover:text-red-600 transition-colors">@researchpartner771</a>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-4">
                     <div className="w-12 h-12 rounded-2xl bg-slate-50 text-slate-600 flex items-center justify-center shrink-0">
                       <MapPin className="w-6 h-6" />
                     </div>
