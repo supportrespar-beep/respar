@@ -11,7 +11,7 @@ import { motion } from 'framer-motion'
 
 export function HeroSection() {
   return (
-    <section id="hero" className="relative min-h-[60vh] flex items-center pt-36 pb-16 lg:pt-48 lg:pb-24 overflow-hidden">
+    <section id="hero" className="relative flex items-center pt-28 pb-12 lg:pt-32 lg:pb-16 overflow-hidden">
       {/* Dynamic Background Elements */}
       <div className="absolute inset-0 bg-grid-pattern opacity-[0.03] -z-10" />
       <div className="absolute top-[-10%] right-[-5%] w-[500px] h-[500px] bg-blue-400/10 rounded-full blur-[120px] -z-10 animate-pulse" />
@@ -117,64 +117,42 @@ export function HeroSection() {
             initial={{ opacity: 0, scale: 0.9, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 1, ease: 'easeOut', delay: 0.2 }}
-            className="relative flex justify-center lg:justify-end"
+            className="relative flex justify-center lg:justify-center"
           >
-            {/* Floating stat — top left */}
-            <motion.div
-              initial={{ opacity: 0, x: -20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6, delay: 0.6 }}
-              className="absolute -left-4 top-8 z-20 bg-white rounded-2xl shadow-xl border border-slate-100 px-4 py-3 flex items-center gap-3"
-            >
-              <div className="w-10 h-10 rounded-xl bg-blue-50 flex items-center justify-center shrink-0">
-                <BookOpen className="w-5 h-5 text-blue-600" />
+            {/* Main image */}
+            <div className="relative group hover:scale-[1.02] transition-transform duration-700 w-full max-w-[420px] sm:max-w-[550px] mx-auto lg:mx-auto">
+              
+              {/* Dotted Circle Background Pattern */}
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[140%] h-[140%] -z-10 animate-[pulse_4s_ease-in-out_infinite] opacity-70">
+                <svg className="w-full h-full" viewBox="0 0 800 800">
+                  {Array.from({ length: 22 }).map((_, i) => {
+                    const r = (i + 1) * 16;
+                    return (
+                      <circle
+                        key={i}
+                        cx="400"
+                        cy="400"
+                        r={r}
+                        fill="none"
+                        stroke="rgba(0, 102, 255, 0.15)"
+                        strokeWidth="3"
+                        strokeDasharray="0 14"
+                        strokeLinecap="round"
+                      />
+                    );
+                  })}
+                </svg>
               </div>
-              <div>
-                <p className="text-xs text-slate-400 font-medium">Papers Published</p>
-                <p className="text-lg font-black text-slate-900 leading-none">500+</p>
-              </div>
-            </motion.div>
 
-            {/* Floating stat — top right */}
-            <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6, delay: 0.75 }}
-              className="absolute -right-4 top-10 z-20 bg-white rounded-2xl shadow-xl border border-slate-100 px-4 py-3 flex items-center gap-3"
-            >
-              <div className="w-10 h-10 rounded-xl bg-amber-50 flex items-center justify-center shrink-0">
-                <Users className="w-5 h-5 text-amber-500" />
-              </div>
-              <div>
-                <p className="text-xs text-slate-400 font-medium">Happy Scholars</p>
-                <p className="text-lg font-black text-slate-900 leading-none">1,200+</p>
-              </div>
-            </motion.div>
-
-            {/* Main image card */}
-            <div className="relative rounded-[2.5rem] overflow-hidden border-8 border-white shadow-[0_50px_100px_-20px_rgba(0,0,0,0.18)] bg-white group hover:scale-[1.02] transition-transform duration-700 max-w-[360px] sm:max-w-[450px] aspect-square mx-auto lg:ml-auto">
               <Image
-                src="/assets/hero-advisor-new.png"
+                src="/assets/hero-advisor-v3.png"
                 alt="Research Partner Advisor"
                 width={1000}
                 height={1000}
-                className="w-full h-full object-cover object-top"
+                className="w-full h-auto object-contain relative z-10"
                 priority
               />
-
-              {/* Publication success badge — bottom */}
-              <div className="absolute bottom-5 left-1/2 -translate-x-1/2 bg-white/95 backdrop-blur-sm px-5 py-3 rounded-2xl shadow-xl border border-white flex items-center gap-3 whitespace-nowrap">
-                <div className="px-3 py-1.5 bg-amber-500 rounded-xl text-white font-black text-sm shadow-md shadow-amber-500/30">
-                  100%
-                </div>
-                <span className="text-[12px] font-bold text-slate-800 uppercase tracking-wider">
-                  Publication Success
-                </span>
-              </div>
             </div>
-
-            {/* Backdrop ring */}
-            <div className="absolute -inset-4 border border-primary/5 rounded-[3rem] -z-10 animate-pulse" />
           </motion.div>
         </div>
       </Container>
